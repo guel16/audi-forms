@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <title>Audi Forms</title>
+</head>
+<body>
+    <header id="cabecalho">
+            <!-- Menu Sanduiche -->
+            <div class="menu-bar">
+                <input type="checkbox" id="menu-bar-mobile">
+                <label for="menu-bar-mobile" class="botao-sanduiche">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <nav class="menu-lateral">
+                    <ul>
+                        <li><a href="#">Sobre</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Direitos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        <img src="img/logo.png" alt="">
+    </header>
+    <main id="vitrine-form">
+        <h1>Preencha os campos abaixo que nos <br>
+        entramos em contato com você!</h1> 
+    <form action="preencher">
+        <label for="name" form="name">Nome</label>
+        <input type="text"> <br>
+        <label for="number-tel">Telefone</label>
+        <input type="number" onclick=""> <br>
+        <label for="email">Email</label>
+        <input type="email" required> <br>
+     <div class="radio-conteiner">
+        <button id="enviar-function">Enviar</button>
+     </div>
+    </form>
+     </main>
+</body>
+</html>
