@@ -17,6 +17,7 @@ Abaixo estão as ferramentas e linguagens utilizadas para construir este projeto
 <div align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
 </div>
 
 ## 🎨 Layout
@@ -28,4 +29,5 @@ O layout foi construído seguindo a paleta de cores escura da Audi:
 ## 📋 Como rodar o projeto
 1. Clone este repositório:
    ```bash
+
    git clone [https://github.com/guel16/NOME_DO_SEU_REPOSITORIO.git](https://github.com/guel16/NOME_DO_SEU_REPOSITORIO.git)
